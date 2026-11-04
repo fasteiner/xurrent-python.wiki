@@ -7,7 +7,7 @@
 A knowledge article with instructions for end users or specialists, linked to services and
 requests.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -100,7 +100,7 @@ knowledge_article.get_requests(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /knowledge_articles/{id}/requests` · Uses: [Request](Request)
+API: `GET /knowledge_articles/{id}/requests` · Uses: [Request](https://github.com/fasteiner/xurrent-python/wiki/Request)
 
 ### get_service_instances
 
@@ -109,7 +109,7 @@ knowledge_article.get_service_instances(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /knowledge_articles/{id}/service_instances` · Uses: [ServiceInstance](ServiceInstance)
+API: `GET /knowledge_articles/{id}/service_instances` · Uses: [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance)
 
 ### get_translations
 
@@ -146,8 +146,8 @@ Used by: `KnowledgeArticle.status`
 ## Cross references
 
 Uses:
-- [Request](Request): `get_requests()`
-- [ServiceInstance](ServiceInstance): `get_service_instances()`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `get_requests()`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `get_service_instances()`
 
 Used by:
-- [Request](Request): `get_knowledge_articles()`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `get_knowledge_articles()`

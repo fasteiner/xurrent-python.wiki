@@ -6,7 +6,7 @@
 
 A workflow template from which workflows (changes) are created.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,9 +18,9 @@ The named arguments of the constructor. Every other field of the API response is
 | `subject` | `Optional[str]` | `None` |  |
 | `disabled` | `Optional[bool]` | `None` |  |
 | `category` |  | `None` | [WorkflowTemplateCategory](#workflowtemplatecategory) (unknown values stay text) |
-| `service` |  | `None` | [Service](Service) |
-| `workflow_manager` |  | `None` | [Person](Person) |
-| `ui_extension` |  | `None` | [UiExtension](UiExtension) |
+| `service` |  | `None` | [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) |
+| `workflow_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `ui_extension` |  | `None` | [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension) |
 
 ## Class methods
 
@@ -108,10 +108,10 @@ Used by: `WorkflowTemplate.category`
 ## Cross references
 
 Uses:
-- [Person](Person): `workflow_manager`
-- [Service](Service): `service`
-- [UiExtension](UiExtension): `ui_extension`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `workflow_manager`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `service`
+- [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension): `ui_extension`
 
 Used by:
-- [Product](Product): `workflow_template`
-- [RequestTemplate](RequestTemplate): `workflow_template`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `workflow_template`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `workflow_template`

@@ -6,7 +6,7 @@
 
 A person (user) of the account; Person.get_me() returns the API user.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -17,8 +17,8 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` |  |  |  |
 | `name` | `str` | `None` |  |
 | `primary_email` | `str` | `None` |  |
-| `site` |  | `None` | [Site](Site) |
-| `organization` |  | `None` | [Organization](Organization) |
+| `site` |  | `None` | [Site](https://github.com/fasteiner/xurrent-python/wiki/Site) |
+| `organization` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
 
 ## Class methods
 
@@ -81,7 +81,7 @@ person.get_teams() -> List['Team']
 
 Retrieve the teams of the person.
 
-API: `GET /people/{id}/teams` · Uses: [Team](Team)
+API: `GET /people/{id}/teams` · Uses: [Team](https://github.com/fasteiner/xurrent-python/wiki/Team)
 
 ### update
 
@@ -150,7 +150,7 @@ person.get_cis() -> List
 
 Retrieve configuration items for this person instance.
 
-API: `GET /people/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /people/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ### get_addresses
 
@@ -220,7 +220,7 @@ person.get_out_of_office_periods() -> List
 
 Retrieve out-of-office periods for this person instance.
 
-API: `GET /people/{id}/out_of_office_periods` · Uses: [OutOfOfficePeriod](OutOfOfficePeriod)
+API: `GET /people/{id}/out_of_office_periods` · Uses: [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod)
 
 ### get_skill_pools
 
@@ -230,7 +230,7 @@ person.get_skill_pools() -> List
 
 Retrieve skill pools for this person instance.
 
-API: `GET /people/{id}/skill_pools` · Uses: [SkillPool](SkillPool)
+API: `GET /people/{id}/skill_pools` · Uses: [SkillPool](https://github.com/fasteiner/xurrent-python/wiki/SkillPool)
 
 ## Enums
 
@@ -249,28 +249,28 @@ Used by: `Person.get_people`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`
-- [Organization](Organization): `organization`
-- [OutOfOfficePeriod](OutOfOfficePeriod): `get_out_of_office_periods()`
-- [Site](Site): `site`
-- [SkillPool](SkillPool): `get_skill_pools()`
-- [Team](Team): `get_teams()`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `organization`
+- [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod): `get_out_of_office_periods()`
+- [Site](https://github.com/fasteiner/xurrent-python/wiki/Site): `site`
+- [SkillPool](https://github.com/fasteiner/xurrent-python/wiki/SkillPool): `get_skill_pools()`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `get_teams()`
 
 Used by:
-- [Organization](Organization): `get_people()`, `manager`, `substitute`
-- [OutOfOfficePeriod](OutOfOfficePeriod): `approval_delegate`, `person`
-- [Problem](Problem): `manager`, `member`
-- [Product](Product): `workflow_manager`
-- [Project](Project): `manager`
-- [ProjectTask](ProjectTask): `manager`
-- [Release](Release): `manager`
-- [Request](Request): `created_by`, `member`, `requested_by`, `requested_for`
-- [RequestTemplate](RequestTemplate): `member`, `workflow_manager`
-- [Risk](Risk): `manager`
-- [Service](Service): `availability_manager`, `capacity_manager`, `change_manager`, `continuity_manager`, `knowledge_manager`, `problem_manager`, `release_manager`, `service_owner`
-- [ShopOrderLine](ShopOrderLine): `requested_by`, `requested_for`
-- [SkillPool](SkillPool): `get_members()`, `manager`
-- [Team](Team): `get_members()`
-- [UiExtension](UiExtension): `created_by`, `updated_by`
-- [Workflow](Workflow): `manager`
-- [WorkflowTemplate](WorkflowTemplate): `workflow_manager`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `get_people()`, `manager`, `substitute`
+- [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod): `approval_delegate`, `person`
+- [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem): `manager`, `member`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `workflow_manager`
+- [Project](https://github.com/fasteiner/xurrent-python/wiki/Project): `manager`
+- [ProjectTask](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask): `manager`
+- [Release](https://github.com/fasteiner/xurrent-python/wiki/Release): `manager`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `created_by`, `member`, `requested_by`, `requested_for`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `member`, `workflow_manager`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `manager`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `availability_manager`, `capacity_manager`, `change_manager`, `continuity_manager`, `knowledge_manager`, `problem_manager`, `release_manager`, `service_owner`
+- [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine): `requested_by`, `requested_for`
+- [SkillPool](https://github.com/fasteiner/xurrent-python/wiki/SkillPool): `get_members()`, `manager`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `get_members()`
+- [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension): `created_by`, `updated_by`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `manager`
+- [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate): `workflow_manager`

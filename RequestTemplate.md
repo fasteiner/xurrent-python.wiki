@@ -6,7 +6,7 @@
 
 A request template (standard request) that prefills requests for a service.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -20,16 +20,16 @@ The named arguments of the constructor. Every other field of the API response is
 | `category` |  | `None` | [RequestTemplateCategory](#requesttemplatecategory) (unknown values stay text) |
 | `status` |  | `None` | [RequestTemplateStatus](#requesttemplatestatus) (unknown values stay text) |
 | `impact` |  | `None` | [RequestTemplateImpact](#requesttemplateimpact) (unknown values stay text) |
-| `service` |  | `None` | [Service](Service) |
-| `member` |  | `None` | [Person](Person) |
-| `team` |  | `None` | [Team](Team) |
-| `ci` |  | `None` | [ConfigurationItem](ConfigurationItem) |
-| `supplier` |  | `None` | [Organization](Organization) |
-| `workflow_template` |  | `None` | [WorkflowTemplate](WorkflowTemplate) |
-| `workflow_manager` |  | `None` | [Person](Person) |
-| `support_hours` |  | `None` | [Calendar](Calendar) |
-| `effort_class` |  | `None` | [EffortClass](EffortClass) |
-| `ui_extension` |  | `None` | [UiExtension](UiExtension) |
+| `service` |  | `None` | [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) |
+| `member` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `ci` |  | `None` | [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem) |
+| `supplier` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
+| `workflow_template` |  | `None` | [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate) |
+| `workflow_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `support_hours` |  | `None` | [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar) |
+| `effort_class` |  | `None` | [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass) |
+| `ui_extension` |  | `None` | [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension) |
 
 ## Class methods
 
@@ -148,17 +148,17 @@ Used by: `RequestTemplate.impact`
 ## Cross references
 
 Uses:
-- [Calendar](Calendar): `support_hours`
-- [ConfigurationItem](ConfigurationItem): `ci`
-- [EffortClass](EffortClass): `effort_class`
-- [Organization](Organization): `supplier`
-- [Person](Person): `member`, `workflow_manager`
-- [Service](Service): `service`
-- [Team](Team): `team`
-- [UiExtension](UiExtension): `ui_extension`
-- [WorkflowTemplate](WorkflowTemplate): `workflow_template`
+- [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar): `support_hours`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `ci`
+- [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass): `effort_class`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `supplier`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `member`, `workflow_manager`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `service`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `team`
+- [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension): `ui_extension`
+- [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate): `workflow_template`
 
 Used by:
-- [Service](Service): `get_request_templates()`
-- [ShopArticle](ShopArticle): `fulfillment_template`
-- [ShopOrderLine](ShopOrderLine): `fulfillment_template`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `get_request_templates()`
+- [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle): `fulfillment_template`
+- [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine): `fulfillment_template`

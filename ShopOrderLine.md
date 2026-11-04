@@ -6,7 +6,7 @@
 
 A line of a shop order: one ordered shop article with its quantity and fulfillment.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -20,13 +20,13 @@ The named arguments of the constructor. Every other field of the API response is
 | `status` |  | `None` | [ShopOrderLineStatus](#shoporderlinestatus) (unknown values stay text) |
 | `ordered_at` |  | `None` |  |
 | `completed_at` |  | `None` |  |
-| `shop_article` |  | `None` | [ShopArticle](ShopArticle) |
-| `requested_for` |  | `None` | [Person](Person) |
-| `requested_by` |  | `None` | [Person](Person) |
-| `fulfillment_request` |  | `None` | [Request](Request) |
-| `fulfillment_task` |  | `None` | [Task](Task) |
-| `fulfillment_template` |  | `None` | [RequestTemplate](RequestTemplate) |
-| `order` |  | `None` | [Request](Request) |
+| `shop_article` |  | `None` | [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle) |
+| `requested_for` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `requested_by` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `fulfillment_request` |  | `None` | [Request](https://github.com/fasteiner/xurrent-python/wiki/Request) |
+| `fulfillment_task` |  | `None` | [Task](https://github.com/fasteiner/xurrent-python/wiki/Task) |
+| `fulfillment_template` |  | `None` | [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate) |
+| `order` |  | `None` | [Request](https://github.com/fasteiner/xurrent-python/wiki/Request) |
 | `recurring_period` |  | `None` | [ShopOrderLineRecurringPeriod](#shoporderlinerecurringperiod) (unknown values stay text) |
 
 ## Class methods
@@ -113,8 +113,8 @@ Used by: `ShopOrderLine.recurring_period`
 ## Cross references
 
 Uses:
-- [Person](Person): `requested_by`, `requested_for`
-- [Request](Request): `fulfillment_request`, `order`
-- [RequestTemplate](RequestTemplate): `fulfillment_template`
-- [ShopArticle](ShopArticle): `shop_article`
-- [Task](Task): `fulfillment_task`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `requested_by`, `requested_for`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `fulfillment_request`, `order`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `fulfillment_template`
+- [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle): `shop_article`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `fulfillment_task`

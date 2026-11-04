@@ -6,7 +6,7 @@
 
 A release that bundles workflows (changes) to be implemented together.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,7 +18,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `subject` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ReleaseStatus](#releasestatus) (unknown values stay text) |
 | `impact` | `Optional[str]` | `None` | [ReleaseImpact](#releaseimpact) (unknown values stay text) |
-| `manager` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -101,7 +101,7 @@ release.get_workflows(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /releases/{id}/workflows` · Uses: [Workflow](Workflow)
+API: `GET /releases/{id}/workflows` · Uses: [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow)
 
 ### get_notes
 
@@ -165,5 +165,5 @@ Used by: `Release.impact`
 ## Cross references
 
 Uses:
-- [Person](Person): `manager`
-- [Workflow](Workflow): `get_workflows()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `get_workflows()`

@@ -6,7 +6,7 @@
 
 A service of a provider, with its service instances, offerings, request templates and SLAs.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -19,17 +19,17 @@ The named arguments of the constructor. Every other field of the API response is
 | `disabled` | `Optional[bool]` | `None` |  |
 | `impact` | `Optional[str]` | `None` |  |
 | `keywords` | `Optional[str]` | `None` |  |
-| `provider` |  | `None` | [Organization](Organization) |
-| `support_team` |  | `None` | [Team](Team) |
-| `first_line_team` |  | `None` | [Team](Team) |
-| `service_owner` |  | `None` | [Person](Person) |
-| `availability_manager` |  | `None` | [Person](Person) |
-| `capacity_manager` |  | `None` | [Person](Person) |
-| `change_manager` |  | `None` | [Person](Person) |
-| `continuity_manager` |  | `None` | [Person](Person) |
-| `knowledge_manager` |  | `None` | [Person](Person) |
-| `problem_manager` |  | `None` | [Person](Person) |
-| `release_manager` |  | `None` | [Person](Person) |
+| `provider` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
+| `support_team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `first_line_team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `service_owner` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `availability_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `capacity_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `change_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `continuity_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `knowledge_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `problem_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `release_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -100,7 +100,7 @@ service.get_request_templates() -> List
 
 Retrieve request templates for this service instance.
 
-API: `GET /services/{id}/request_templates` · Uses: [RequestTemplate](RequestTemplate)
+API: `GET /services/{id}/request_templates` · Uses: [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate)
 
 ### get_risks
 
@@ -110,7 +110,7 @@ service.get_risks() -> List
 
 Retrieve risks for this service instance.
 
-API: `GET /services/{id}/risks` · Uses: [Risk](Risk)
+API: `GET /services/{id}/risks` · Uses: [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk)
 
 ### get_service_instances
 
@@ -120,7 +120,7 @@ service.get_service_instances() -> List
 
 Retrieve service instances for this service.
 
-API: `GET /services/{id}/service_instances` · Uses: [ServiceInstance](ServiceInstance)
+API: `GET /services/{id}/service_instances` · Uses: [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance)
 
 ### get_slas
 
@@ -140,7 +140,7 @@ service.get_service_offerings() -> List
 
 Retrieve service offerings for this service.
 
-API: `GET /services/{id}/service_offerings` · Uses: [ServiceOffering](ServiceOffering)
+API: `GET /services/{id}/service_offerings` · Uses: [ServiceOffering](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering)
 
 ## Enums
 
@@ -156,18 +156,18 @@ Used by: `Service.get_services`
 ## Cross references
 
 Uses:
-- [Organization](Organization): `provider`
-- [Person](Person): `availability_manager`, `capacity_manager`, `change_manager`, `continuity_manager`, `knowledge_manager`, `problem_manager`, `release_manager`, `service_owner`
-- [RequestTemplate](RequestTemplate): `get_request_templates()`
-- [Risk](Risk): `get_risks()`
-- [ServiceInstance](ServiceInstance): `get_service_instances()`
-- [ServiceOffering](ServiceOffering): `get_service_offerings()`
-- [Team](Team): `first_line_team`, `support_team`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `provider`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `availability_manager`, `capacity_manager`, `change_manager`, `continuity_manager`, `knowledge_manager`, `problem_manager`, `release_manager`, `service_owner`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `get_request_templates()`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `get_risks()`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `get_service_instances()`
+- [ServiceOffering](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering): `get_service_offerings()`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `first_line_team`, `support_team`
 
 Used by:
-- [Product](Product): `service`
-- [RequestTemplate](RequestTemplate): `service`
-- [Risk](Risk): `get_services()`
-- [ServiceInstance](ServiceInstance): `service`
-- [ServiceOffering](ServiceOffering): `service`
-- [WorkflowTemplate](WorkflowTemplate): `service`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `service`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `service`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `get_services()`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `service`
+- [ServiceOffering](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering): `service`
+- [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate): `service`

@@ -6,7 +6,7 @@
 
 A category that groups shop articles.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -82,4 +82,4 @@ Used by: `ShopArticleCategory.get_shop_article_categories`
 ## Cross references
 
 Used by:
-- [ShopArticle](ShopArticle): `category`
+- [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle): `category`

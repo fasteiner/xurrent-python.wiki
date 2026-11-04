@@ -6,7 +6,7 @@
 
 A problem: the unknown or known cause of one or more incidents, with the requests linked to it.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,9 +18,9 @@ The named arguments of the constructor. Every other field of the API response is
 | `subject` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ProblemStatus](#problemstatus) (unknown values stay text) |
 | `impact` | `Optional[str]` | `None` | [ProblemImpact](#problemimpact) (unknown values stay text) |
-| `manager` |  | `None` | [Person](Person) |
-| `team` |  | `None` | [Team](Team) |
-| `member` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `member` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -103,7 +103,7 @@ problem.get_requests(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /problems/{id}/requests` · Uses: [Request](Request)
+API: `GET /problems/{id}/requests` · Uses: [Request](https://github.com/fasteiner/xurrent-python/wiki/Request)
 
 ### get_notes
 
@@ -180,9 +180,9 @@ Used by: `Problem.impact`
 ## Cross references
 
 Uses:
-- [Person](Person): `manager`, `member`
-- [Request](Request): `get_requests()`
-- [Team](Team): `team`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`, `member`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `get_requests()`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `team`
 
 Used by:
-- [Workflow](Workflow): `get_problems()`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `get_problems()`

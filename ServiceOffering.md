@@ -7,7 +7,7 @@
 A service offering: the conditions (support hours, targets, charges) under which a service is
 provided.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,7 +18,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` | `int` |  |  |
 | `name` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ServiceOfferingStatus](#serviceofferingstatus) (unknown values stay text) |
-| `service` |  | `None` | [Service](Service) |
+| `service` |  | `None` | [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) |
 
 ## Class methods
 
@@ -93,7 +93,7 @@ Used by: `ServiceOffering.status`
 ## Cross references
 
 Uses:
-- [Service](Service): `service`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `service`
 
 Used by:
-- [Service](Service): `get_service_offerings()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `get_service_offerings()`

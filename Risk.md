@@ -6,7 +6,7 @@
 
 A risk that could affect services, projects or organizations.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,7 +18,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `subject` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [RiskStatus](#riskstatus) (unknown values stay text) |
 | `severity` | `Optional[str]` | `None` | [RiskSeverity](#riskseverity) (unknown values stay text) |
-| `manager` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -101,7 +101,7 @@ risk.get_organizations(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /risks/{id}/organizations` · Uses: [Organization](Organization)
+API: `GET /risks/{id}/organizations` · Uses: [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization)
 
 ### get_projects
 
@@ -110,7 +110,7 @@ risk.get_projects(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /risks/{id}/projects` · Uses: [Project](Project)
+API: `GET /risks/{id}/projects` · Uses: [Project](https://github.com/fasteiner/xurrent-python/wiki/Project)
 
 ### get_services
 
@@ -119,7 +119,7 @@ risk.get_services(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /risks/{id}/services` · Uses: [Service](Service)
+API: `GET /risks/{id}/services` · Uses: [Service](https://github.com/fasteiner/xurrent-python/wiki/Service)
 
 ## Enums
 
@@ -159,11 +159,11 @@ Used by: `Risk.severity`
 ## Cross references
 
 Uses:
-- [Organization](Organization): `get_organizations()`
-- [Person](Person): `manager`
-- [Project](Project): `get_projects()`
-- [Service](Service): `get_services()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `get_organizations()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`
+- [Project](https://github.com/fasteiner/xurrent-python/wiki/Project): `get_projects()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `get_services()`
 
 Used by:
-- [Organization](Organization): `get_risks()`
-- [Service](Service): `get_risks()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `get_risks()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `get_risks()`

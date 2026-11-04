@@ -7,7 +7,7 @@
 A custom collection: an account-defined list whose elements can be selected in UI extension
 fields.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -89,7 +89,7 @@ custom_collection.get_elements(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /custom_collections/{id}/collection_elements` · Uses: [CustomCollectionElement](CustomCollectionElement)
+API: `GET /custom_collections/{id}/collection_elements` · Uses: [CustomCollectionElement](https://github.com/fasteiner/xurrent-python/wiki/CustomCollectionElement)
 
 ## Enums
 
@@ -105,7 +105,7 @@ Used by: `CustomCollection.get_custom_collections`
 ## Cross references
 
 Uses:
-- [CustomCollectionElement](CustomCollectionElement): `get_elements()`
+- [CustomCollectionElement](https://github.com/fasteiner/xurrent-python/wiki/CustomCollectionElement): `get_elements()`
 
 Used by:
-- [CustomCollectionElement](CustomCollectionElement): `custom_collection`
+- [CustomCollectionElement](https://github.com/fasteiner/xurrent-python/wiki/CustomCollectionElement): `custom_collection`

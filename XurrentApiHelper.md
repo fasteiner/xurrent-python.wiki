@@ -8,7 +8,7 @@ Connection to the Xurrent API: authentication (API token or OAuth client credent
 pagination, retries on rate limits, and helpers for search, archive, trash, audit lines and bulk
 export/import.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Constructor
 

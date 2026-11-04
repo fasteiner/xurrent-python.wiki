@@ -6,7 +6,7 @@
 
 A workflow (change) with its tasks, linked requests and problems.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -17,7 +17,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` | `int` |  |  |
 | `subject` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [WorkflowStatus](#workflowstatus) (unknown values stay text) |
-| `manager` | `Optional[Dict]` | `None` | [Person](Person) |
+| `manager` | `Optional[Dict]` | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 | `category` | `Optional[WorkflowCategory]` | `None` | [WorkflowCategory](#workflowcategory) (unknown values stay text) |
 
 ## Class methods
@@ -50,7 +50,7 @@ Workflow.get_workflow_tasks_by_workflow_id(connection_object: XurrentApiHelper, 
 
 Retrieve all tasks associated with a workflow by its ID.
 
-Uses: [Task](Task)
+Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### get_workflow_task_by_template_id
 
@@ -60,7 +60,7 @@ Workflow.get_workflow_task_by_template_id(connection_object: XurrentApiHelper, w
 
 Retrieve a specific task associated with a workflow by template ID.
 
-Uses: [Task](Task)
+Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### create
 
@@ -100,7 +100,7 @@ workflow.get_tasks(queryfilter: dict = None) -> List['Task']
 
 Retrieve all tasks associated with the current workflow instance.
 
-API: `GET /workflows/{id}/tasks` · Uses: [Task](Task)
+API: `GET /workflows/{id}/tasks` · Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### get_task_by_template_id
 
@@ -110,7 +110,7 @@ workflow.get_task_by_template_id(templateID: int) -> List['Task']
 
 Retrieve a specific task associated with the current workflow by template ID.
 
-Uses: [Task](Task)
+Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### update
 
@@ -130,7 +130,7 @@ workflow.create_task(data: dict)
 
 Create a new task associated with the current workflow instance.
 
-Uses: [Task](Task)
+Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### close
 
@@ -225,7 +225,7 @@ workflow.get_requests() -> List
 
 Retrieve requests associated with the current workflow instance.
 
-API: `GET /workflows/{id}/requests` · Uses: [Request](Request)
+API: `GET /workflows/{id}/requests` · Uses: [Request](https://github.com/fasteiner/xurrent-python/wiki/Request)
 
 ### get_problems
 
@@ -235,7 +235,7 @@ workflow.get_problems() -> List
 
 Retrieve problems associated with the current workflow instance.
 
-API: `GET /workflows/{id}/problems` · Uses: [Problem](Problem)
+API: `GET /workflows/{id}/problems` · Uses: [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem)
 
 ## Enums
 
@@ -289,13 +289,13 @@ Used by: `Workflow.get_workflows`
 ## Cross references
 
 Uses:
-- [Person](Person): `manager`
-- [Problem](Problem): `get_problems()`
-- [Request](Request): `get_requests()`
-- [Task](Task): `create_task()`, `get_task_by_template_id()`, `get_tasks()`, `get_workflow_task_by_template_id()`, `get_workflow_tasks_by_workflow_id()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`
+- [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem): `get_problems()`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `get_requests()`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `create_task()`, `get_task_by_template_id()`, `get_tasks()`, `get_workflow_task_by_template_id()`, `get_workflow_tasks_by_workflow_id()`
 
 Used by:
-- [Project](Project): `get_workflows()`
-- [Release](Release): `get_workflows()`
-- [Request](Request): `workflow`
-- [Task](Task): `get_workflow()`, `get_workflow_of_task()`
+- [Project](https://github.com/fasteiner/xurrent-python/wiki/Project): `get_workflows()`
+- [Release](https://github.com/fasteiner/xurrent-python/wiki/Release): `get_workflows()`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `workflow`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `get_workflow()`, `get_workflow_of_task()`

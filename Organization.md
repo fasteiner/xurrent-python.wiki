@@ -6,7 +6,7 @@
 
 An organization (internal department, customer or supplier) with its people, contracts and SLAs.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -21,8 +21,8 @@ The named arguments of the constructor. Every other field of the API response is
 | `end_user_privacy` | `Optional[bool]` | `None` |  |
 | `parent` |  | `None` | Organization |
 | `business_unit_organization` |  | `None` | Organization |
-| `manager` |  | `None` | [Person](Person) |
-| `substitute` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `substitute` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -119,7 +119,7 @@ organization.get_people(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /organizations/{id}/people` · Uses: [Person](Person)
+API: `GET /organizations/{id}/people` · Uses: [Person](https://github.com/fasteiner/xurrent-python/wiki/Person)
 
 ### get_children
 
@@ -158,7 +158,7 @@ organization.get_contracts() -> List
 
 Retrieve contracts for this organization instance.
 
-API: `GET /organizations/{id}/contracts` · Uses: [Contract](Contract)
+API: `GET /organizations/{id}/contracts` · Uses: [Contract](https://github.com/fasteiner/xurrent-python/wiki/Contract)
 
 ### get_risks
 
@@ -168,7 +168,7 @@ organization.get_risks() -> List
 
 Retrieve risks for this organization instance.
 
-API: `GET /organizations/{id}/risks` · Uses: [Risk](Risk)
+API: `GET /organizations/{id}/risks` · Uses: [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk)
 
 ### get_slas
 
@@ -188,7 +188,7 @@ organization.get_time_allocations() -> List
 
 Retrieve time allocations for this organization instance.
 
-API: `GET /organizations/{id}/time_allocations` · Uses: [TimeAllocation](TimeAllocation)
+API: `GET /organizations/{id}/time_allocations` · Uses: [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation)
 
 ## Enums
 
@@ -210,15 +210,15 @@ Used by: `Organization.get_organizations`
 ## Cross references
 
 Uses:
-- [Contract](Contract): `get_contracts()`
-- [Person](Person): `get_people()`, `manager`, `substitute`
-- [Risk](Risk): `get_risks()`
-- [TimeAllocation](TimeAllocation): `get_time_allocations()`
+- [Contract](https://github.com/fasteiner/xurrent-python/wiki/Contract): `get_contracts()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_people()`, `manager`, `substitute`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `get_risks()`
+- [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation): `get_time_allocations()`
 
 Used by:
-- [Contract](Contract): `customer`
-- [Person](Person): `organization`
-- [Product](Product): `financial_owner`, `supplier`
-- [RequestTemplate](RequestTemplate): `supplier`
-- [Risk](Risk): `get_organizations()`
-- [Service](Service): `provider`
+- [Contract](https://github.com/fasteiner/xurrent-python/wiki/Contract): `customer`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `organization`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `financial_owner`, `supplier`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `supplier`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `get_organizations()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `provider`

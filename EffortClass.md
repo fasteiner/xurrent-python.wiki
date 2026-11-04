@@ -6,7 +6,7 @@
 
 An effort class: a kind of work (e.g. normal hours or overtime) used to classify time spent.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -95,7 +95,7 @@ Used by: `EffortClass.get_effort_classes`
 ## Cross references
 
 Used by:
-- [OutOfOfficePeriod](OutOfOfficePeriod): `effort_class`
-- [RequestTemplate](RequestTemplate): `effort_class`
-- [SkillPool](SkillPool): `get_effort_classes()`
-- [TimeAllocation](TimeAllocation): `effort_class`
+- [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod): `effort_class`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `effort_class`
+- [SkillPool](https://github.com/fasteiner/xurrent-python/wiki/SkillPool): `get_effort_classes()`
+- [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation): `effort_class`

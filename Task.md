@@ -6,7 +6,7 @@
 
 A task of a workflow (change), e.g. an approval or an implementation activity.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -61,7 +61,7 @@ Task.get_workflow_of_task(connection_object: XurrentApiHelper, id, expand: bool 
 ```
 
 
-Uses: [Workflow](Workflow)
+Uses: [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow)
 
 ### update_by_id
 
@@ -87,7 +87,7 @@ task.get_workflow(expand: bool = False) -> 'Workflow'
 ```
 
 
-Uses: [Workflow](Workflow)
+Uses: [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow)
 
 ### update
 
@@ -185,7 +185,7 @@ task.get_cis() -> List
 
 Retrieve configuration items associated with the current task instance.
 
-API: `GET /tasks/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /tasks/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ### get_predecessors
 
@@ -215,7 +215,7 @@ task.get_service_instances() -> List
 
 Retrieve service instances associated with the current task instance.
 
-API: `GET /tasks/{id}/service_instances` · Uses: [ServiceInstance](ServiceInstance)
+API: `GET /tasks/{id}/service_instances` · Uses: [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance)
 
 ### get_automation_rules
 
@@ -263,11 +263,11 @@ Used by: `Task.get_tasks`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`
-- [ServiceInstance](ServiceInstance): `get_service_instances()`
-- [Workflow](Workflow): `get_workflow()`, `get_workflow_of_task()`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `get_service_instances()`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `get_workflow()`, `get_workflow_of_task()`
 
 Used by:
-- [Project](Project): `get_tasks()`
-- [ShopOrderLine](ShopOrderLine): `fulfillment_task`
-- [Workflow](Workflow): `create_task()`, `get_task_by_template_id()`, `get_tasks()`, `get_workflow_task_by_template_id()`, `get_workflow_tasks_by_workflow_id()`
+- [Project](https://github.com/fasteiner/xurrent-python/wiki/Project): `get_tasks()`
+- [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine): `fulfillment_task`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `create_task()`, `get_task_by_template_id()`, `get_tasks()`, `get_workflow_task_by_template_id()`, `get_workflow_tasks_by_workflow_id()`

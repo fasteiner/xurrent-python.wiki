@@ -6,7 +6,7 @@
 
 A skill pool: a group of people with a specific expertise, with its effort classes.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -17,7 +17,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` | `int` |  |  |
 | `name` | `Optional[str]` | `None` |  |
 | `disabled` | `Optional[bool]` | `None` |  |
-| `manager` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -87,7 +87,7 @@ skill_pool.get_members(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /skill_pools/{id}/members` · Uses: [Person](Person)
+API: `GET /skill_pools/{id}/members` · Uses: [Person](https://github.com/fasteiner/xurrent-python/wiki/Person)
 
 ### get_effort_classes
 
@@ -96,7 +96,7 @@ skill_pool.get_effort_classes(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /skill_pools/{id}/effort_classes` · Uses: [EffortClass](EffortClass)
+API: `GET /skill_pools/{id}/effort_classes` · Uses: [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass)
 
 ## Enums
 
@@ -112,8 +112,8 @@ Used by: `SkillPool.get_skill_pools`
 ## Cross references
 
 Uses:
-- [EffortClass](EffortClass): `get_effort_classes()`
-- [Person](Person): `get_members()`, `manager`
+- [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass): `get_effort_classes()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_members()`, `manager`
 
 Used by:
-- [Person](Person): `get_skill_pools()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_skill_pools()`

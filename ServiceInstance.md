@@ -6,7 +6,7 @@
 
 A service instance: one installation of a service, with its configuration items and SLAs.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -17,7 +17,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` | `int` |  |  |
 | `name` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ServiceInstanceStatus](#serviceinstancestatus) (unknown values stay text) |
-| `service` |  | `None` | [Service](Service) |
+| `service` |  | `None` | [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) |
 
 ## Class methods
 
@@ -73,7 +73,7 @@ service_instance.get_cis(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /service_instances/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /service_instances/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ### get_slas
 
@@ -108,11 +108,11 @@ Used by: `ServiceInstance.status`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`
-- [Service](Service): `service`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `service`
 
 Used by:
-- [KnowledgeArticle](KnowledgeArticle): `get_service_instances()`
-- [Service](Service): `get_service_instances()`
-- [Task](Task): `get_service_instances()`
-- [Team](Team): `get_service_instances()`
+- [KnowledgeArticle](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle): `get_service_instances()`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `get_service_instances()`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `get_service_instances()`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `get_service_instances()`

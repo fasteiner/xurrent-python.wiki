@@ -6,7 +6,7 @@
 
 A contract with a customer or supplier organization, covering configuration items.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -17,7 +17,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `id` | `int` |  |  |
 | `name` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ContractStatus](#contractstatus) (unknown values stay text) |
-| `customer` |  | `None` | [Organization](Organization) |
+| `customer` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
 
 ## Class methods
 
@@ -73,7 +73,7 @@ contract.get_cis(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /contracts/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /contracts/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ## Enums
 
@@ -100,8 +100,8 @@ Used by: `Contract.status`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`
-- [Organization](Organization): `customer`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `customer`
 
 Used by:
-- [Organization](Organization): `get_contracts()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `get_contracts()`

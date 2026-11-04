@@ -6,7 +6,7 @@
 
 An article that can be ordered in the shop.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -24,10 +24,10 @@ The named arguments of the constructor. Every other field of the API response is
 | `short_description` | `Optional[str]` | `None` |  |
 | `full_description` | `Optional[str]` | `None` |  |
 | `picture_uri` | `Optional[str]` | `None` |  |
-| `category` |  | `None` | [ShopArticleCategory](ShopArticleCategory) |
-| `product` |  | `None` | [Product](Product) |
-| `calendar` |  | `None` | [Calendar](Calendar) |
-| `fulfillment_template` |  | `None` | [RequestTemplate](RequestTemplate) |
+| `category` |  | `None` | [ShopArticleCategory](https://github.com/fasteiner/xurrent-python/wiki/ShopArticleCategory) |
+| `product` |  | `None` | [Product](https://github.com/fasteiner/xurrent-python/wiki/Product) |
+| `calendar` |  | `None` | [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar) |
+| `fulfillment_template` |  | `None` | [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate) |
 
 ## Class methods
 
@@ -114,10 +114,10 @@ Used by: `ShopArticle.recurring_period`
 ## Cross references
 
 Uses:
-- [Calendar](Calendar): `calendar`
-- [Product](Product): `product`
-- [RequestTemplate](RequestTemplate): `fulfillment_template`
-- [ShopArticleCategory](ShopArticleCategory): `category`
+- [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar): `calendar`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `product`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `fulfillment_template`
+- [ShopArticleCategory](https://github.com/fasteiner/xurrent-python/wiki/ShopArticleCategory): `category`
 
 Used by:
-- [ShopOrderLine](ShopOrderLine): `shop_article`
+- [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine): `shop_article`

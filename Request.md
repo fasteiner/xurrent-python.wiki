@@ -6,7 +6,7 @@
 
 A request (incident, RFC, RFI, order, ...) with its notes and linked configuration items.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -23,16 +23,16 @@ The named arguments of the constructor. Every other field of the API response is
 | `status` | `Optional[str]` | `None` |  |
 | `next_target_at` | `Optional[datetime]` | `None` |  |
 | `completed_at` | `Optional[datetime]` | `None` |  |
-| `team` | `Optional[Dict[str, str]]` | `None` | [Team](Team) |
-| `member` | `Optional['Person']` | `None` | [Person](Person) |
+| `team` | `Optional[Dict[str, str]]` | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `member` | `Optional['Person']` | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 | `grouped_into` | `Optional[int]` | `None` |  |
 | `service_instance` | `Optional[Dict[str, str]]` | `None` |  |
 | `created_at` | `Optional[datetime]` | `None` |  |
 | `updated_at` | `Optional[datetime]` | `None` |  |
-| `workflow` | `Optional['Workflow']` | `None` | [Workflow](Workflow) |
-| `requested_by` | `Optional['Person']` | `None` | [Person](Person) |
-| `requested_for` | `Optional['Person']` | `None` | [Person](Person) |
-| `created_by` | `Optional['Person']` | `None` | [Person](Person) |
+| `workflow` | `Optional['Workflow']` | `None` | [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow) |
+| `requested_by` | `Optional['Person']` | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `requested_for` | `Optional['Person']` | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `created_by` | `Optional['Person']` | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -92,7 +92,7 @@ Retrieve configuration items associated with a request.
 - `request_id`: ID of the request
 - Returns: List of ConfigurationItem objects
 
-API: `GET /requests/{request_id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /requests/{request_id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ### add_ci_to_request_by_id
 
@@ -273,7 +273,7 @@ Retrieve configuration items associated with this request instance.
 
 - Returns: List of ConfigurationItem objects
 
-API: `GET /requests/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /requests/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ### add_ci
 
@@ -319,7 +319,7 @@ request.get_knowledge_articles() -> List
 
 Retrieve all knowledge articles associated with this request instance.
 
-API: `GET /requests/{id}/knowledge_articles` · Uses: [KnowledgeArticle](KnowledgeArticle)
+API: `GET /requests/{id}/knowledge_articles` · Uses: [KnowledgeArticle](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle)
 
 ### get_automation_rules
 
@@ -429,14 +429,14 @@ Used by: `Request.get_notes`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`, `get_cis_by_request_id()`
-- [KnowledgeArticle](KnowledgeArticle): `get_knowledge_articles()`
-- [Person](Person): `created_by`, `member`, `requested_by`, `requested_for`
-- [Team](Team): `team`
-- [Workflow](Workflow): `workflow`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`, `get_cis_by_request_id()`
+- [KnowledgeArticle](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle): `get_knowledge_articles()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `created_by`, `member`, `requested_by`, `requested_for`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `team`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `workflow`
 
 Used by:
-- [KnowledgeArticle](KnowledgeArticle): `get_requests()`
-- [Problem](Problem): `get_requests()`
-- [ShopOrderLine](ShopOrderLine): `fulfillment_request`, `order`
-- [Workflow](Workflow): `get_requests()`
+- [KnowledgeArticle](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle): `get_requests()`
+- [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem): `get_requests()`
+- [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine): `fulfillment_request`, `order`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `get_requests()`

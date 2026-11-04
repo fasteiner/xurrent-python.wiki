@@ -6,7 +6,7 @@ Python SDK for the [Xurrent REST API](https://developer.xurrent.com/v1/). Source
 
 ## Getting started
 
-Every call goes through a [XurrentApiHelper](XurrentApiHelper): it authenticates (API token or OAuth client credentials), follows the pagination of the API and retries on HTTP 429.
+Every call goes through a [XurrentApiHelper](https://github.com/fasteiner/xurrent-python/wiki/XurrentApiHelper): it authenticates (API token or OAuth client credentials), follows the pagination of the API and retries on HTTP 429.
 
 ```python
 from xurrent import XurrentApiHelper, Request, PredefinedFilter
@@ -29,111 +29,111 @@ notes = request.get_notes(sort="-created_at", max_results=1)
 
 | Class | API resource | Module | Description |
 |---|---|---|---|
-| [Calendar](Calendar) | `/calendars` | `xurrent.calendars` | Business hours (calendar hours per weekday) and holidays that define when service hours, support |
-| [ClosureCode](ClosureCode) | `/closure_codes` | `xurrent.closure_codes` | A closure code that classifies how a request was resolved. |
-| [ConfigurationItem](ConfigurationItem) | `/cis` | `xurrent.configuration_items` | A configuration item (CI): hardware, software or another asset registered in the CMDB, based on |
-| [Contract](Contract) | `/contracts` | `xurrent.contracts` | A contract with a customer or supplier organization, covering configuration items. |
-| [CustomCollection](CustomCollection) | `/custom_collections` | `xurrent.custom_collections` | A custom collection: an account-defined list whose elements can be selected in UI extension |
-| [CustomCollectionElement](CustomCollectionElement) | `/custom_collection_elements` | `xurrent.custom_collection_elements` | An element (selectable value) of a custom collection. |
-| [EffortClass](EffortClass) | `/effort_classes` | `xurrent.effort_classes` | An effort class: a kind of work (e.g. normal hours or overtime) used to classify time spent. |
-| [Holiday](Holiday) | `/holidays` | `xurrent.holidays` | A holiday: a period during which the calendars it is linked to are not active. |
-| [KnowledgeArticle](KnowledgeArticle) | `/knowledge_articles` | `xurrent.knowledge_articles` | A knowledge article with instructions for end users or specialists, linked to services and |
-| [Organization](Organization) | `/organizations` | `xurrent.organizations` | An organization (internal department, customer or supplier) with its people, contracts and SLAs. |
-| [OutOfOfficePeriod](OutOfOfficePeriod) | `/out_of_office_periods` | `xurrent.out_of_office_periods` | A period in which a person is out of office, optionally with an approval delegate. |
-| [Person](Person) | `/people` | `xurrent.people` | A person (user) of the account; Person.get_me() returns the API user. |
-| [Problem](Problem) | `/problems` | `xurrent.problems` | A problem: the unknown or known cause of one or more incidents, with the requests linked to it. |
-| [Product](Product) | `/products` | `xurrent.products` | A product (model or type) from which configuration items are created. |
-| [ProductCategory](ProductCategory) | `/product_categories` | `xurrent.product_categories` | A product category that groups products and sets their rule set (e.g. physical asset or |
-| [Project](Project) | `/projects` | `xurrent.projects` | A project with its phases, tasks, workflows and risks. |
-| [ProjectTask](ProjectTask) | `/project_tasks` | `xurrent.project_tasks` | A task of a project, assigned to a team or a person. |
-| [Release](Release) | `/releases` | `xurrent.releases` | A release that bundles workflows (changes) to be implemented together. |
-| [Request](Request) | `/requests` | `xurrent.requests` | A request (incident, RFC, RFI, order, ...) with its notes and linked configuration items. |
-| [RequestTemplate](RequestTemplate) | `/request_templates` | `xurrent.request_templates` | A request template (standard request) that prefills requests for a service. |
-| [Risk](Risk) | `/risks` | `xurrent.risks` | A risk that could affect services, projects or organizations. |
-| [Service](Service) | `/services` | `xurrent.services` | A service of a provider, with its service instances, offerings, request templates and SLAs. |
-| [ServiceInstance](ServiceInstance) | `/service_instances` | `xurrent.service_instances` | A service instance: one installation of a service, with its configuration items and SLAs. |
-| [ServiceOffering](ServiceOffering) | `/service_offerings` | `xurrent.service_offerings` | A service offering: the conditions (support hours, targets, charges) under which a service is |
-| [ShopArticle](ShopArticle) | `/shop_articles` | `xurrent.shop_articles` | An article that can be ordered in the shop. |
-| [ShopArticleCategory](ShopArticleCategory) | `/shop_article_categories` | `xurrent.shop_article_categories` | A category that groups shop articles. |
-| [ShopOrderLine](ShopOrderLine) | `/shop_order_lines` | `xurrent.shop_order_lines` | A line of a shop order: one ordered shop article with its quantity and fulfillment. |
-| [Site](Site) | `/sites` | `xurrent.sites` | A site (location) of people and configuration items. |
-| [SkillPool](SkillPool) | `/skill_pools` | `xurrent.skill_pools` | A skill pool: a group of people with a specific expertise, with its effort classes. |
-| [Task](Task) | `/tasks` | `xurrent.tasks` | A task of a workflow (change), e.g. an approval or an implementation activity. |
-| [Team](Team) | `/teams` | `xurrent.teams` | A team of people to which requests, tasks and problems are assigned. |
-| [TimeAllocation](TimeAllocation) | `/time_allocations` | `xurrent.time_allocations` | A time allocation: an activity (e.g. a meeting or training) for which people register time |
-| [UiExtension](UiExtension) | `/ui_extensions` | `xurrent.ui_extensions` | A UI extension: custom fields and form logic for records of one category. |
-| [Workflow](Workflow) | `/workflows` | `xurrent.workflows` | A workflow (change) with its tasks, linked requests and problems. |
-| [WorkflowTemplate](WorkflowTemplate) | `/workflow_templates` | `xurrent.workflow_templates` | A workflow template from which workflows (changes) are created. |
+| [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar) | `/calendars` | `xurrent.calendars` | Business hours (calendar hours per weekday) and holidays that define when service hours, support |
+| [ClosureCode](https://github.com/fasteiner/xurrent-python/wiki/ClosureCode) | `/closure_codes` | `xurrent.closure_codes` | A closure code that classifies how a request was resolved. |
+| [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem) | `/cis` | `xurrent.configuration_items` | A configuration item (CI): hardware, software or another asset registered in the CMDB, based on |
+| [Contract](https://github.com/fasteiner/xurrent-python/wiki/Contract) | `/contracts` | `xurrent.contracts` | A contract with a customer or supplier organization, covering configuration items. |
+| [CustomCollection](https://github.com/fasteiner/xurrent-python/wiki/CustomCollection) | `/custom_collections` | `xurrent.custom_collections` | A custom collection: an account-defined list whose elements can be selected in UI extension |
+| [CustomCollectionElement](https://github.com/fasteiner/xurrent-python/wiki/CustomCollectionElement) | `/custom_collection_elements` | `xurrent.custom_collection_elements` | An element (selectable value) of a custom collection. |
+| [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass) | `/effort_classes` | `xurrent.effort_classes` | An effort class: a kind of work (e.g. normal hours or overtime) used to classify time spent. |
+| [Holiday](https://github.com/fasteiner/xurrent-python/wiki/Holiday) | `/holidays` | `xurrent.holidays` | A holiday: a period during which the calendars it is linked to are not active. |
+| [KnowledgeArticle](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle) | `/knowledge_articles` | `xurrent.knowledge_articles` | A knowledge article with instructions for end users or specialists, linked to services and |
+| [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) | `/organizations` | `xurrent.organizations` | An organization (internal department, customer or supplier) with its people, contracts and SLAs. |
+| [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod) | `/out_of_office_periods` | `xurrent.out_of_office_periods` | A period in which a person is out of office, optionally with an approval delegate. |
+| [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) | `/people` | `xurrent.people` | A person (user) of the account; Person.get_me() returns the API user. |
+| [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem) | `/problems` | `xurrent.problems` | A problem: the unknown or known cause of one or more incidents, with the requests linked to it. |
+| [Product](https://github.com/fasteiner/xurrent-python/wiki/Product) | `/products` | `xurrent.products` | A product (model or type) from which configuration items are created. |
+| [ProductCategory](https://github.com/fasteiner/xurrent-python/wiki/ProductCategory) | `/product_categories` | `xurrent.product_categories` | A product category that groups products and sets their rule set (e.g. physical asset or |
+| [Project](https://github.com/fasteiner/xurrent-python/wiki/Project) | `/projects` | `xurrent.projects` | A project with its phases, tasks, workflows and risks. |
+| [ProjectTask](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask) | `/project_tasks` | `xurrent.project_tasks` | A task of a project, assigned to a team or a person. |
+| [Release](https://github.com/fasteiner/xurrent-python/wiki/Release) | `/releases` | `xurrent.releases` | A release that bundles workflows (changes) to be implemented together. |
+| [Request](https://github.com/fasteiner/xurrent-python/wiki/Request) | `/requests` | `xurrent.requests` | A request (incident, RFC, RFI, order, ...) with its notes and linked configuration items. |
+| [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate) | `/request_templates` | `xurrent.request_templates` | A request template (standard request) that prefills requests for a service. |
+| [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk) | `/risks` | `xurrent.risks` | A risk that could affect services, projects or organizations. |
+| [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) | `/services` | `xurrent.services` | A service of a provider, with its service instances, offerings, request templates and SLAs. |
+| [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance) | `/service_instances` | `xurrent.service_instances` | A service instance: one installation of a service, with its configuration items and SLAs. |
+| [ServiceOffering](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering) | `/service_offerings` | `xurrent.service_offerings` | A service offering: the conditions (support hours, targets, charges) under which a service is |
+| [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle) | `/shop_articles` | `xurrent.shop_articles` | An article that can be ordered in the shop. |
+| [ShopArticleCategory](https://github.com/fasteiner/xurrent-python/wiki/ShopArticleCategory) | `/shop_article_categories` | `xurrent.shop_article_categories` | A category that groups shop articles. |
+| [ShopOrderLine](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine) | `/shop_order_lines` | `xurrent.shop_order_lines` | A line of a shop order: one ordered shop article with its quantity and fulfillment. |
+| [Site](https://github.com/fasteiner/xurrent-python/wiki/Site) | `/sites` | `xurrent.sites` | A site (location) of people and configuration items. |
+| [SkillPool](https://github.com/fasteiner/xurrent-python/wiki/SkillPool) | `/skill_pools` | `xurrent.skill_pools` | A skill pool: a group of people with a specific expertise, with its effort classes. |
+| [Task](https://github.com/fasteiner/xurrent-python/wiki/Task) | `/tasks` | `xurrent.tasks` | A task of a workflow (change), e.g. an approval or an implementation activity. |
+| [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) | `/teams` | `xurrent.teams` | A team of people to which requests, tasks and problems are assigned. |
+| [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation) | `/time_allocations` | `xurrent.time_allocations` | A time allocation: an activity (e.g. a meeting or training) for which people register time |
+| [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension) | `/ui_extensions` | `xurrent.ui_extensions` | A UI extension: custom fields and form logic for records of one category. |
+| [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow) | `/workflows` | `xurrent.workflows` | A workflow (change) with its tasks, linked requests and problems. |
+| [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate) | `/workflow_templates` | `xurrent.workflow_templates` | A workflow template from which workflows (changes) are created. |
 
-Core: [XurrentApiHelper](XurrentApiHelper) (connection, `api_call`, `search`, `list_archive`, `list_trash`, `list_audit_lines`, `bulk_export`, `bulk_import`).
+Core: [XurrentApiHelper](https://github.com/fasteiner/xurrent-python/wiki/XurrentApiHelper) (connection, `api_call`, `search`, `list_archive`, `list_trash`, `list_audit_lines`, `bulk_export`, `bulk_import`).
 
 ## Enums
 
 | Enum | Values | Page |
 |---|---|---|
-| [CalendarPredefinedFilter](Calendar#calendarpredefinedfilter) | `enabled`, `disabled` | Calendar |
-| [CompletionReason](Request#completionreason) | `solved`, `workaround`, `gone`, `duplicate`, `withdrawn`, `no_reply`, `rejected`, `conflict`, `declined`, `unsolvable` | Request |
-| [ConfigurationItemPredefinedFilter](ConfigurationItem#configurationitempredefinedfilter) | `active`, `inactive`, `supported_by_my_teams` | ConfigurationItem |
-| [ContractPredefinedFilter](Contract#contractpredefinedfilter) | `active`, `inactive` | Contract |
-| [ContractStatus](Contract#contractstatus) | `being_prepared`, `scheduled_for_activation`, `active`, `expired` | Contract |
-| [CustomCollectionElementPredefinedFilter](CustomCollectionElement#customcollectionelementpredefinedfilter) | `disabled`, `enabled` | CustomCollectionElement |
-| [CustomCollectionPredefinedFilter](CustomCollection#customcollectionpredefinedfilter) | `disabled`, `enabled` | CustomCollection |
-| [EffortClassPredefinedFilter](EffortClass#effortclasspredefinedfilter) | `enabled`, `disabled` | EffortClass |
-| [KnowledgeArticlePredefinedFilter](KnowledgeArticle#knowledgearticlepredefinedfilter) | `active`, `archived`, `managed_by_me` | KnowledgeArticle |
-| [KnowledgeArticleStatus](KnowledgeArticle#knowledgearticlestatus) | `work_in_progress`, `not_validated`, `validated`, `archived` | KnowledgeArticle |
-| [OrganizationPredefinedFilter](Organization#organizationpredefinedfilter) | `disabled`, `enabled`, `external`, `internal`, `trusted`, `directory`, `support_domain`, `managed_by_me` | Organization |
-| [OutOfOfficePeriodPredefinedFilter](OutOfOfficePeriod#outofofficeperiodpredefinedfilter) | `open`, `completed` | OutOfOfficePeriod |
-| [PeoplePredefinedFilter](Person#peoplepredefinedfilter) | `disabled`, `enabled`, `internal`, `directory`, `support_domain` | Person |
-| [PredefinedFilter](Request#predefinedfilter) | `completed`, `open`, `requested_by_or_for_me`, `assigned_to_my_team`, `assigned_to_me`, `waiting_for_me`, `problem_management_review`, `sla_accountability` | Request |
-| [PredefinedNotesFilter](Request#predefinednotesfilter) | `public`, `internal` | Request |
-| [ProblemImpact](Problem#problemimpact) | `none`, `low`, `medium`, `high`, `top` | Problem |
-| [ProblemPredefinedFilter](Problem#problempredefinedfilter) | `active`, `known_errors`, `progress_halted`, `solved`, `managed_by_me`, `assigned_to_my_team`, `assigned_to_my_teams`, `assigned_to_me` | Problem |
-| [ProblemStatus](Problem#problemstatus) | `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `analyzed`, `change_requested`, `workflow_pending`, `on_backlog`, `project_pending`, `progress_halted`, `solved` | Problem |
-| [ProductCategoryRuleSet](ProductCategory#productcategoryruleset) | `physical_asset`, `logical_asset_with_financial_data`, `logical_asset_without_financial_data`, `server`, `software`, `software_distribution_package` | ProductCategory |
-| [ProductDepreciationMethod](Product#productdepreciationmethod) | `not_depreciated`, `double_declining_balance`, `reducing_balance`, `straight_line`, `sum_of_the_years_digits` | Product |
-| [ProductPredefinedFilter](Product#productpredefinedfilter) | `disabled`, `enabled`, `supported_by_my_teams` | Product |
-| [ProjectCategory](Project#projectcategory) | `small`, `medium`, `large` | Project |
-| [ProjectPredefinedFilter](Project#projectpredefinedfilter) | `completed`, `open`, `managed_by_me` | Project |
-| [ProjectStatus](Project#projectstatus) | `registered`, `in_progress`, `progress_halted`, `completed` | Project |
-| [ProjectTaskCategory](ProjectTask#projecttaskcategory) | `activity`, `approval`, `milestone` | ProjectTask |
-| [ProjectTaskPredefinedFilter](ProjectTask#projecttaskpredefinedfilter) | `finished`, `open`, `managed_by_me`, `assigned_to_me`, `open_to_me` | ProjectTask |
-| [ProjectTaskStatus](ProjectTask#projecttaskstatus) | `registered`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `failed`, `rejected`, `completed`, `approved`, `canceled` | ProjectTask |
-| [ReleaseImpact](Release#releaseimpact) | `none`, `low`, `medium`, `high`, `top` | Release |
-| [ReleasePredefinedFilter](Release#releasepredefinedfilter) | `completed`, `open`, `managed_by_me` | Release |
-| [ReleaseStatus](Release#releasestatus) | `registered`, `in_progress`, `progress_halted`, `completed` | Release |
-| [RequestCategory](Request#requestcategory) | `incident`, `rfc`, `rfi`, `reservation`, `order`, `fulfillment`, `complaint`, `compliment`, `other` | Request |
-| [RequestStatus](Request#requeststatus) | `declined`, `on_backlog`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `reservation_pending`, `workflow_pending`, `project_pending`, `completed` | Request |
-| [RequestTemplateCategory](RequestTemplate#requesttemplatecategory) | `incident`, `rfc`, `rfi`, `reservation`, `order`, `fulfillment`, `complaint`, `compliment`, `other` | RequestTemplate |
-| [RequestTemplateImpact](RequestTemplate#requesttemplateimpact) | `low`, `medium`, `high`, `top` | RequestTemplate |
-| [RequestTemplatePredefinedFilter](RequestTemplate#requesttemplatepredefinedfilter) | `disabled`, `enabled` | RequestTemplate |
-| [RequestTemplateStatus](RequestTemplate#requesttemplatestatus) | `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `workflow_pending`, `completed` | RequestTemplate |
-| [RiskPredefinedFilter](Risk#riskpredefinedfilter) | `open`, `closed` | Risk |
-| [RiskSeverity](Risk#riskseverity) | `low`, `medium`, `high`, `very_high` | Risk |
-| [RiskStatus](Risk#riskstatus) | `anticipated`, `materialized`, `closed` | Risk |
-| [ServiceInstancePredefinedFilter](ServiceInstance#serviceinstancepredefinedfilter) | `active`, `inactive` | ServiceInstance |
-| [ServiceInstanceStatus](ServiceInstance#serviceinstancestatus) | `being_prepared`, `in_production`, `discontinued` | ServiceInstance |
-| [ServiceOfferingPredefinedFilter](ServiceOffering#serviceofferingpredefinedfilter) | `catalog`, `portfolio` | ServiceOffering |
-| [ServiceOfferingStatus](ServiceOffering#serviceofferingstatus) | `planned`, `unpublished`, `available`, `temporarily_unavailable`, `discontinued` | ServiceOffering |
-| [ServicePredefinedFilter](Service#servicepredefinedfilter) | `disabled`, `enabled` | Service |
-| [ShopArticleCategoryPredefinedFilter](ShopArticleCategory#shoparticlecategorypredefinedfilter) | `directory`, `support_domain` | ShopArticleCategory |
-| [ShopArticlePredefinedFilter](ShopArticle#shoparticlepredefinedfilter) | `enabled`, `disabled`, `on_offer` | ShopArticle |
-| [ShopArticleRecurringPeriod](ShopArticle#shoparticlerecurringperiod) | `monthly`, `yearly` | ShopArticle |
-| [ShopOrderLinePredefinedFilter](ShopOrderLine#shoporderlinepredefinedfilter) | `open`, `completed`, `canceled`, `personal` | ShopOrderLine |
-| [ShopOrderLineRecurringPeriod](ShopOrderLine#shoporderlinerecurringperiod) | `monthly`, `yearly` | ShopOrderLine |
-| [ShopOrderLineStatus](ShopOrderLine#shoporderlinestatus) | `in_cart`, `workflow_pending`, `fulfillment_pending`, `completed`, `canceled` | ShopOrderLine |
-| [SitePredefinedFilter](Site#sitepredefinedfilter) | `disabled`, `enabled`, `directory`, `support_domain` | Site |
-| [SkillPoolPredefinedFilter](SkillPool#skillpoolpredefinedfilter) | `disabled`, `enabled` | SkillPool |
-| [TaskPredefinedFilter](Task#taskpredefinedfilter) | `finished`, `open`, `managed_by_me`, `assigned_to_my_team`, `assigned_to_me`, `approval_by_me` | Task |
-| [TaskStatus](Task#taskstatus) | `registered`, `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `request_pending`, `failed`, `rejected`, `completed`, `approved`, `canceled` | Task |
-| [TeamPredefinedFilter](Team#teampredefinedfilter) | `disabled`, `enabled` | Team |
-| [TimeAllocationCustomerCategory](TimeAllocation#timeallocationcustomercategory) | `none`, `selected`, `any` | TimeAllocation |
-| [TimeAllocationDescriptionCategory](TimeAllocation#timeallocationdescriptioncategory) | `hidden`, `optional`, `required` | TimeAllocation |
-| [TimeAllocationPredefinedFilter](TimeAllocation#timeallocationpredefinedfilter) | `enabled`, `disabled` | TimeAllocation |
-| [TimeAllocationServiceCategory](TimeAllocation#timeallocationservicecategory) | `none`, `selected`, `any` | TimeAllocation |
-| [UiExtensionCategory](UiExtension#uiextensioncategory) | `request_template`, `knowledge_article_template`, `problem`, `release`, `workflow_template`, `task_template`, `project`, `project_task_template`, `service`, `service_instance`, `product`, `product_category`, `contract`, `organization`, `team`, `person`, `site`, `risk`, `custom_collection`, `scim_user`, `app_offering`, `shop_article` | UiExtension |
-| [WorkflowCategory](Workflow#workflowcategory) | `standard`, `non_standard`, `emergency`, `order` | Workflow |
-| [WorkflowCompletionReason](Workflow#workflowcompletionreason) | `withdrawn`, `rejected`, `rolled_back`, `failed`, `partial`, `disruptive`, `complete` | Workflow |
-| [WorkflowPredefinedFilter](Workflow#workflowpredefinedfilter) | `open`, `completed`, `managed_by_me` | Workflow |
-| [WorkflowStatus](Workflow#workflowstatus) | `being_created`, `registered`, `in_progress`, `progress_halted`, `completed` | Workflow |
-| [WorkflowTemplateCategory](WorkflowTemplate#workflowtemplatecategory) | `standard`, `non_standard`, `emergency`, `order` | WorkflowTemplate |
-| [WorkflowTemplatePredefinedFilter](WorkflowTemplate#workflowtemplatepredefinedfilter) | `disabled`, `enabled` | WorkflowTemplate |
+| [CalendarPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Calendar#calendarpredefinedfilter) | `enabled`, `disabled` | Calendar |
+| [CompletionReason](https://github.com/fasteiner/xurrent-python/wiki/Request#completionreason) | `solved`, `workaround`, `gone`, `duplicate`, `withdrawn`, `no_reply`, `rejected`, `conflict`, `declined`, `unsolvable` | Request |
+| [ConfigurationItemPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem#configurationitempredefinedfilter) | `active`, `inactive`, `supported_by_my_teams` | ConfigurationItem |
+| [ContractPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Contract#contractpredefinedfilter) | `active`, `inactive` | Contract |
+| [ContractStatus](https://github.com/fasteiner/xurrent-python/wiki/Contract#contractstatus) | `being_prepared`, `scheduled_for_activation`, `active`, `expired` | Contract |
+| [CustomCollectionElementPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/CustomCollectionElement#customcollectionelementpredefinedfilter) | `disabled`, `enabled` | CustomCollectionElement |
+| [CustomCollectionPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/CustomCollection#customcollectionpredefinedfilter) | `disabled`, `enabled` | CustomCollection |
+| [EffortClassPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/EffortClass#effortclasspredefinedfilter) | `enabled`, `disabled` | EffortClass |
+| [KnowledgeArticlePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle#knowledgearticlepredefinedfilter) | `active`, `archived`, `managed_by_me` | KnowledgeArticle |
+| [KnowledgeArticleStatus](https://github.com/fasteiner/xurrent-python/wiki/KnowledgeArticle#knowledgearticlestatus) | `work_in_progress`, `not_validated`, `validated`, `archived` | KnowledgeArticle |
+| [OrganizationPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Organization#organizationpredefinedfilter) | `disabled`, `enabled`, `external`, `internal`, `trusted`, `directory`, `support_domain`, `managed_by_me` | Organization |
+| [OutOfOfficePeriodPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod#outofofficeperiodpredefinedfilter) | `open`, `completed` | OutOfOfficePeriod |
+| [PeoplePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Person#peoplepredefinedfilter) | `disabled`, `enabled`, `internal`, `directory`, `support_domain` | Person |
+| [PredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Request#predefinedfilter) | `completed`, `open`, `requested_by_or_for_me`, `assigned_to_my_team`, `assigned_to_me`, `waiting_for_me`, `problem_management_review`, `sla_accountability` | Request |
+| [PredefinedNotesFilter](https://github.com/fasteiner/xurrent-python/wiki/Request#predefinednotesfilter) | `public`, `internal` | Request |
+| [ProblemImpact](https://github.com/fasteiner/xurrent-python/wiki/Problem#problemimpact) | `none`, `low`, `medium`, `high`, `top` | Problem |
+| [ProblemPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Problem#problempredefinedfilter) | `active`, `known_errors`, `progress_halted`, `solved`, `managed_by_me`, `assigned_to_my_team`, `assigned_to_my_teams`, `assigned_to_me` | Problem |
+| [ProblemStatus](https://github.com/fasteiner/xurrent-python/wiki/Problem#problemstatus) | `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `analyzed`, `change_requested`, `workflow_pending`, `on_backlog`, `project_pending`, `progress_halted`, `solved` | Problem |
+| [ProductCategoryRuleSet](https://github.com/fasteiner/xurrent-python/wiki/ProductCategory#productcategoryruleset) | `physical_asset`, `logical_asset_with_financial_data`, `logical_asset_without_financial_data`, `server`, `software`, `software_distribution_package` | ProductCategory |
+| [ProductDepreciationMethod](https://github.com/fasteiner/xurrent-python/wiki/Product#productdepreciationmethod) | `not_depreciated`, `double_declining_balance`, `reducing_balance`, `straight_line`, `sum_of_the_years_digits` | Product |
+| [ProductPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Product#productpredefinedfilter) | `disabled`, `enabled`, `supported_by_my_teams` | Product |
+| [ProjectCategory](https://github.com/fasteiner/xurrent-python/wiki/Project#projectcategory) | `small`, `medium`, `large` | Project |
+| [ProjectPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Project#projectpredefinedfilter) | `completed`, `open`, `managed_by_me` | Project |
+| [ProjectStatus](https://github.com/fasteiner/xurrent-python/wiki/Project#projectstatus) | `registered`, `in_progress`, `progress_halted`, `completed` | Project |
+| [ProjectTaskCategory](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask#projecttaskcategory) | `activity`, `approval`, `milestone` | ProjectTask |
+| [ProjectTaskPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask#projecttaskpredefinedfilter) | `finished`, `open`, `managed_by_me`, `assigned_to_me`, `open_to_me` | ProjectTask |
+| [ProjectTaskStatus](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask#projecttaskstatus) | `registered`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `failed`, `rejected`, `completed`, `approved`, `canceled` | ProjectTask |
+| [ReleaseImpact](https://github.com/fasteiner/xurrent-python/wiki/Release#releaseimpact) | `none`, `low`, `medium`, `high`, `top` | Release |
+| [ReleasePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Release#releasepredefinedfilter) | `completed`, `open`, `managed_by_me` | Release |
+| [ReleaseStatus](https://github.com/fasteiner/xurrent-python/wiki/Release#releasestatus) | `registered`, `in_progress`, `progress_halted`, `completed` | Release |
+| [RequestCategory](https://github.com/fasteiner/xurrent-python/wiki/Request#requestcategory) | `incident`, `rfc`, `rfi`, `reservation`, `order`, `fulfillment`, `complaint`, `compliment`, `other` | Request |
+| [RequestStatus](https://github.com/fasteiner/xurrent-python/wiki/Request#requeststatus) | `declined`, `on_backlog`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `reservation_pending`, `workflow_pending`, `project_pending`, `completed` | Request |
+| [RequestTemplateCategory](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate#requesttemplatecategory) | `incident`, `rfc`, `rfi`, `reservation`, `order`, `fulfillment`, `complaint`, `compliment`, `other` | RequestTemplate |
+| [RequestTemplateImpact](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate#requesttemplateimpact) | `low`, `medium`, `high`, `top` | RequestTemplate |
+| [RequestTemplatePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate#requesttemplatepredefinedfilter) | `disabled`, `enabled` | RequestTemplate |
+| [RequestTemplateStatus](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate#requesttemplatestatus) | `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `workflow_pending`, `completed` | RequestTemplate |
+| [RiskPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Risk#riskpredefinedfilter) | `open`, `closed` | Risk |
+| [RiskSeverity](https://github.com/fasteiner/xurrent-python/wiki/Risk#riskseverity) | `low`, `medium`, `high`, `very_high` | Risk |
+| [RiskStatus](https://github.com/fasteiner/xurrent-python/wiki/Risk#riskstatus) | `anticipated`, `materialized`, `closed` | Risk |
+| [ServiceInstancePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance#serviceinstancepredefinedfilter) | `active`, `inactive` | ServiceInstance |
+| [ServiceInstanceStatus](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance#serviceinstancestatus) | `being_prepared`, `in_production`, `discontinued` | ServiceInstance |
+| [ServiceOfferingPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering#serviceofferingpredefinedfilter) | `catalog`, `portfolio` | ServiceOffering |
+| [ServiceOfferingStatus](https://github.com/fasteiner/xurrent-python/wiki/ServiceOffering#serviceofferingstatus) | `planned`, `unpublished`, `available`, `temporarily_unavailable`, `discontinued` | ServiceOffering |
+| [ServicePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Service#servicepredefinedfilter) | `disabled`, `enabled` | Service |
+| [ShopArticleCategoryPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ShopArticleCategory#shoparticlecategorypredefinedfilter) | `directory`, `support_domain` | ShopArticleCategory |
+| [ShopArticlePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle#shoparticlepredefinedfilter) | `enabled`, `disabled`, `on_offer` | ShopArticle |
+| [ShopArticleRecurringPeriod](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle#shoparticlerecurringperiod) | `monthly`, `yearly` | ShopArticle |
+| [ShopOrderLinePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine#shoporderlinepredefinedfilter) | `open`, `completed`, `canceled`, `personal` | ShopOrderLine |
+| [ShopOrderLineRecurringPeriod](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine#shoporderlinerecurringperiod) | `monthly`, `yearly` | ShopOrderLine |
+| [ShopOrderLineStatus](https://github.com/fasteiner/xurrent-python/wiki/ShopOrderLine#shoporderlinestatus) | `in_cart`, `workflow_pending`, `fulfillment_pending`, `completed`, `canceled` | ShopOrderLine |
+| [SitePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Site#sitepredefinedfilter) | `disabled`, `enabled`, `directory`, `support_domain` | Site |
+| [SkillPoolPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/SkillPool#skillpoolpredefinedfilter) | `disabled`, `enabled` | SkillPool |
+| [TaskPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Task#taskpredefinedfilter) | `finished`, `open`, `managed_by_me`, `assigned_to_my_team`, `assigned_to_me`, `approval_by_me` | Task |
+| [TaskStatus](https://github.com/fasteiner/xurrent-python/wiki/Task#taskstatus) | `registered`, `declined`, `assigned`, `accepted`, `in_progress`, `waiting_for`, `waiting_for_customer`, `request_pending`, `failed`, `rejected`, `completed`, `approved`, `canceled` | Task |
+| [TeamPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Team#teampredefinedfilter) | `disabled`, `enabled` | Team |
+| [TimeAllocationCustomerCategory](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation#timeallocationcustomercategory) | `none`, `selected`, `any` | TimeAllocation |
+| [TimeAllocationDescriptionCategory](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation#timeallocationdescriptioncategory) | `hidden`, `optional`, `required` | TimeAllocation |
+| [TimeAllocationPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation#timeallocationpredefinedfilter) | `enabled`, `disabled` | TimeAllocation |
+| [TimeAllocationServiceCategory](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation#timeallocationservicecategory) | `none`, `selected`, `any` | TimeAllocation |
+| [UiExtensionCategory](https://github.com/fasteiner/xurrent-python/wiki/UiExtension#uiextensioncategory) | `request_template`, `knowledge_article_template`, `problem`, `release`, `workflow_template`, `task_template`, `project`, `project_task_template`, `service`, `service_instance`, `product`, `product_category`, `contract`, `organization`, `team`, `person`, `site`, `risk`, `custom_collection`, `scim_user`, `app_offering`, `shop_article` | UiExtension |
+| [WorkflowCategory](https://github.com/fasteiner/xurrent-python/wiki/Workflow#workflowcategory) | `standard`, `non_standard`, `emergency`, `order` | Workflow |
+| [WorkflowCompletionReason](https://github.com/fasteiner/xurrent-python/wiki/Workflow#workflowcompletionreason) | `withdrawn`, `rejected`, `rolled_back`, `failed`, `partial`, `disruptive`, `complete` | Workflow |
+| [WorkflowPredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/Workflow#workflowpredefinedfilter) | `open`, `completed`, `managed_by_me` | Workflow |
+| [WorkflowStatus](https://github.com/fasteiner/xurrent-python/wiki/Workflow#workflowstatus) | `being_created`, `registered`, `in_progress`, `progress_halted`, `completed` | Workflow |
+| [WorkflowTemplateCategory](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate#workflowtemplatecategory) | `standard`, `non_standard`, `emergency`, `order` | WorkflowTemplate |
+| [WorkflowTemplatePredefinedFilter](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate#workflowtemplatepredefinedfilter) | `disabled`, `enabled` | WorkflowTemplate |

@@ -6,7 +6,7 @@
 
 A site (location) of people and configuration items.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -125,4 +125,4 @@ Used by: `Site.get_sites`
 ## Cross references
 
 Used by:
-- [Person](Person): `site`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `site`

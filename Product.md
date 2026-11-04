@@ -6,7 +6,7 @@
 
 A product (model or type) from which configuration items are created.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,17 +18,17 @@ The named arguments of the constructor. Every other field of the API response is
 | `name` | `Optional[str]` | `None` |  |
 | `brand` | `Optional[str]` | `None` |  |
 | `model` | `Optional[str]` | `None` |  |
-| `category` |  | `None` | [ProductCategory](ProductCategory) |
+| `category` |  | `None` | [ProductCategory](https://github.com/fasteiner/xurrent-python/wiki/ProductCategory) |
 | `rule_set` | `Optional[str]` | `None` |  |
 | `disabled` | `Optional[bool]` | `None` |  |
 | `depreciation_method` |  | `None` | [ProductDepreciationMethod](#productdepreciationmethod) (unknown values stay text) |
-| `support_team` |  | `None` | [Team](Team) |
-| `supplier` |  | `None` | [Organization](Organization) |
-| `financial_owner` |  | `None` | [Organization](Organization) |
-| `workflow_manager` |  | `None` | [Person](Person) |
-| `service` |  | `None` | [Service](Service) |
-| `workflow_template` |  | `None` | [WorkflowTemplate](WorkflowTemplate) |
-| `ui_extension` |  | `None` | [UiExtension](UiExtension) |
+| `support_team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
+| `supplier` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
+| `financial_owner` |  | `None` | [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization) |
+| `workflow_manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `service` |  | `None` | [Service](https://github.com/fasteiner/xurrent-python/wiki/Service) |
+| `workflow_template` |  | `None` | [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate) |
+| `ui_extension` |  | `None` | [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension) |
 
 ## Class methods
 
@@ -98,7 +98,7 @@ product.get_cis() -> List
 ```
 
 
-API: `GET /products/{id}/cis` · Uses: [ConfigurationItem](ConfigurationItem)
+API: `GET /products/{id}/cis` · Uses: [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem)
 
 ## Enums
 
@@ -127,15 +127,15 @@ Used by: `Product.depreciation_method`
 ## Cross references
 
 Uses:
-- [ConfigurationItem](ConfigurationItem): `get_cis()`
-- [Organization](Organization): `financial_owner`, `supplier`
-- [Person](Person): `workflow_manager`
-- [ProductCategory](ProductCategory): `category`
-- [Service](Service): `service`
-- [Team](Team): `support_team`
-- [UiExtension](UiExtension): `ui_extension`
-- [WorkflowTemplate](WorkflowTemplate): `workflow_template`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `get_cis()`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `financial_owner`, `supplier`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `workflow_manager`
+- [ProductCategory](https://github.com/fasteiner/xurrent-python/wiki/ProductCategory): `category`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `service`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `support_team`
+- [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension): `ui_extension`
+- [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate): `workflow_template`
 
 Used by:
-- [ConfigurationItem](ConfigurationItem): `product`
-- [ShopArticle](ShopArticle): `product`
+- [ConfigurationItem](https://github.com/fasteiner/xurrent-python/wiki/ConfigurationItem): `product`
+- [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle): `product`

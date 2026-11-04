@@ -6,7 +6,7 @@
 
 A team of people to which requests, tasks and problems are assigned.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -69,7 +69,7 @@ team.get_members() -> List[Person]
 
 Retrieve the members of the team.
 
-API: `GET /teams/{id}/members` · Uses: [Person](Person)
+API: `GET /teams/{id}/members` · Uses: [Person](https://github.com/fasteiner/xurrent-python/wiki/Person)
 
 ### update
 
@@ -134,7 +134,7 @@ team.get_service_instances() -> List
 
 Retrieve service instances assigned to this team.
 
-API: `GET /teams/{id}/service_instances` · Uses: [ServiceInstance](ServiceInstance)
+API: `GET /teams/{id}/service_instances` · Uses: [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance)
 
 ## Enums
 
@@ -150,14 +150,14 @@ Used by: `Team.get_teams`
 ## Cross references
 
 Uses:
-- [Person](Person): `get_members()`
-- [ServiceInstance](ServiceInstance): `get_service_instances()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_members()`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `get_service_instances()`
 
 Used by:
-- [Person](Person): `get_teams()`
-- [Problem](Problem): `team`
-- [Product](Product): `support_team`
-- [ProjectTask](ProjectTask): `team`
-- [Request](Request): `team`
-- [RequestTemplate](RequestTemplate): `team`
-- [Service](Service): `first_line_team`, `support_team`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_teams()`
+- [Problem](https://github.com/fasteiner/xurrent-python/wiki/Problem): `team`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `support_team`
+- [ProjectTask](https://github.com/fasteiner/xurrent-python/wiki/ProjectTask): `team`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `team`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `team`
+- [Service](https://github.com/fasteiner/xurrent-python/wiki/Service): `first_line_team`, `support_team`

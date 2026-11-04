@@ -7,7 +7,7 @@
 A configuration item (CI): hardware, software or another asset registered in the CMDB, based on
 a product.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -21,7 +21,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `type` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` |  |
 | `attributes` | `Optional[Dict]` | `None` |  |
-| `product` | `Optional[Dict]` | `None` | [Product](Product) |
+| `product` | `Optional[Dict]` | `None` | [Product](https://github.com/fasteiner/xurrent-python/wiki/Product) |
 
 ## Class methods
 
@@ -138,13 +138,13 @@ Used by: `ConfigurationItem.get_configuration_items`
 ## Cross references
 
 Uses:
-- [Product](Product): `product`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `product`
 
 Used by:
-- [Contract](Contract): `get_cis()`
-- [Person](Person): `get_cis()`
-- [Product](Product): `get_cis()`
-- [Request](Request): `get_cis()`, `get_cis_by_request_id()`
-- [RequestTemplate](RequestTemplate): `ci`
-- [ServiceInstance](ServiceInstance): `get_cis()`
-- [Task](Task): `get_cis()`
+- [Contract](https://github.com/fasteiner/xurrent-python/wiki/Contract): `get_cis()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_cis()`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `get_cis()`
+- [Request](https://github.com/fasteiner/xurrent-python/wiki/Request): `get_cis()`, `get_cis_by_request_id()`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `ci`
+- [ServiceInstance](https://github.com/fasteiner/xurrent-python/wiki/ServiceInstance): `get_cis()`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `get_cis()`

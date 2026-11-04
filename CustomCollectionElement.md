@@ -6,7 +6,7 @@
 
 An element (selectable value) of a custom collection.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -20,7 +20,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `disabled` | `Optional[bool]` | `None` |  |
 | `description` | `Optional[str]` | `None` |  |
 | `information` | `Optional[str]` | `None` |  |
-| `custom_collection` |  | `None` | [CustomCollection](CustomCollection) |
+| `custom_collection` |  | `None` | [CustomCollection](https://github.com/fasteiner/xurrent-python/wiki/CustomCollection) |
 
 ## Class methods
 
@@ -97,7 +97,7 @@ Used by: `CustomCollectionElement.get_custom_collection_elements`
 ## Cross references
 
 Uses:
-- [CustomCollection](CustomCollection): `custom_collection`
+- [CustomCollection](https://github.com/fasteiner/xurrent-python/wiki/CustomCollection): `custom_collection`
 
 Used by:
-- [CustomCollection](CustomCollection): `get_elements()`
+- [CustomCollection](https://github.com/fasteiner/xurrent-python/wiki/CustomCollection): `get_elements()`

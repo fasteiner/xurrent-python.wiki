@@ -6,7 +6,7 @@
 
 A UI extension: custom fields and form logic for records of one category.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -19,8 +19,8 @@ The named arguments of the constructor. Every other field of the API response is
 | `category` |  | `None` | [UiExtensionCategory](#uiextensioncategory) (unknown values stay text) |
 | `disabled` | `Optional[bool]` | `None` |  |
 | `title` | `Optional[str]` | `None` |  |
-| `created_by` |  | `None` | [Person](Person) |
-| `updated_by` |  | `None` | [Person](Person) |
+| `created_by` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `updated_by` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -117,10 +117,10 @@ Used by: `UiExtension.category`
 ## Cross references
 
 Uses:
-- [Person](Person): `created_by`, `updated_by`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `created_by`, `updated_by`
 
 Used by:
-- [Product](Product): `ui_extension`
-- [ProductCategory](ProductCategory): `ui_extension`
-- [RequestTemplate](RequestTemplate): `ui_extension`
-- [WorkflowTemplate](WorkflowTemplate): `ui_extension`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `ui_extension`
+- [ProductCategory](https://github.com/fasteiner/xurrent-python/wiki/ProductCategory): `ui_extension`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `ui_extension`
+- [WorkflowTemplate](https://github.com/fasteiner/xurrent-python/wiki/WorkflowTemplate): `ui_extension`

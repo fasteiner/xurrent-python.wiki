@@ -6,7 +6,7 @@
 
 A project with its phases, tasks, workflows and risks.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,7 +18,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `subject` | `Optional[str]` | `None` |  |
 | `status` | `Optional[str]` | `None` | [ProjectStatus](#projectstatus) (unknown values stay text) |
 | `category` | `Optional[str]` | `None` | [ProjectCategory](#projectcategory) (unknown values stay text) |
-| `manager` |  | `None` | [Person](Person) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
 
 ## Class methods
 
@@ -101,7 +101,7 @@ project.get_tasks(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /projects/{id}/tasks` · Uses: [Task](Task)
+API: `GET /projects/{id}/tasks` · Uses: [Task](https://github.com/fasteiner/xurrent-python/wiki/Task)
 
 ### get_phases
 
@@ -119,7 +119,7 @@ project.get_workflows(queryfilter: dict = None) -> List
 ```
 
 
-API: `GET /projects/{id}/workflows` · Uses: [Workflow](Workflow)
+API: `GET /projects/{id}/workflows` · Uses: [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow)
 
 ### get_risks
 
@@ -193,9 +193,9 @@ Used by: `Project.category`
 ## Cross references
 
 Uses:
-- [Person](Person): `manager`
-- [Task](Task): `get_tasks()`
-- [Workflow](Workflow): `get_workflows()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`
+- [Task](https://github.com/fasteiner/xurrent-python/wiki/Task): `get_tasks()`
+- [Workflow](https://github.com/fasteiner/xurrent-python/wiki/Workflow): `get_workflows()`
 
 Used by:
-- [Risk](Risk): `get_projects()`
+- [Risk](https://github.com/fasteiner/xurrent-python/wiki/Risk): `get_projects()`

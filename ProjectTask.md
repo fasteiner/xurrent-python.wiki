@@ -6,7 +6,7 @@
 
 A task of a project, assigned to a team or a person.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -19,8 +19,8 @@ The named arguments of the constructor. Every other field of the API response is
 | `status` | `Optional[str]` | `None` |  |
 | `category` | `Optional[str]` | `None` |  |
 | `project` |  | `None` |  |
-| `manager` |  | `None` | [Person](Person) |
-| `team` |  | `None` | [Team](Team) |
+| `manager` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `team` |  | `None` | [Team](https://github.com/fasteiner/xurrent-python/wiki/Team) |
 
 ## Class methods
 
@@ -137,5 +137,5 @@ Used by: `ProjectTask.get_project_tasks`
 ## Cross references
 
 Uses:
-- [Person](Person): `manager`
-- [Team](Team): `team`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `manager`
+- [Team](https://github.com/fasteiner/xurrent-python/wiki/Team): `team`

@@ -7,7 +7,7 @@
 Business hours (calendar hours per weekday) and holidays that define when service hours, support
 hours and SLA clocks run.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -113,7 +113,7 @@ calendar.get_holidays() -> List
 
 Retrieve the holidays associated with this calendar.
 
-API: `GET /calendars/{id}/holidays` · Uses: [Holiday](Holiday)
+API: `GET /calendars/{id}/holidays` · Uses: [Holiday](https://github.com/fasteiner/xurrent-python/wiki/Holiday)
 
 ## Enums
 
@@ -129,9 +129,9 @@ Used by: `Calendar.get_calendars`
 ## Cross references
 
 Uses:
-- [Holiday](Holiday): `get_holidays()`
+- [Holiday](https://github.com/fasteiner/xurrent-python/wiki/Holiday): `get_holidays()`
 
 Used by:
-- [Holiday](Holiday): `get_calendars()`
-- [RequestTemplate](RequestTemplate): `support_hours`
-- [ShopArticle](ShopArticle): `calendar`
+- [Holiday](https://github.com/fasteiner/xurrent-python/wiki/Holiday): `get_calendars()`
+- [RequestTemplate](https://github.com/fasteiner/xurrent-python/wiki/RequestTemplate): `support_hours`
+- [ShopArticle](https://github.com/fasteiner/xurrent-python/wiki/ShopArticle): `calendar`

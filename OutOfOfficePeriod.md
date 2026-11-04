@@ -6,7 +6,7 @@
 
 A period in which a person is out of office, optionally with an approval delegate.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -18,10 +18,10 @@ The named arguments of the constructor. Every other field of the API response is
 | `start_at` |  | `None` |  |
 | `end_at` |  | `None` |  |
 | `reason` | `Optional[str]` | `None` |  |
-| `person` |  | `None` | [Person](Person) |
-| `approval_delegate` |  | `None` | [Person](Person) |
-| `time_allocation` |  | `None` | [TimeAllocation](TimeAllocation) |
-| `effort_class` |  | `None` | [EffortClass](EffortClass) |
+| `person` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `approval_delegate` |  | `None` | [Person](https://github.com/fasteiner/xurrent-python/wiki/Person) |
+| `time_allocation` |  | `None` | [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation) |
+| `effort_class` |  | `None` | [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass) |
 
 ## Class methods
 
@@ -93,9 +93,9 @@ Used by: `OutOfOfficePeriod.get_out_of_office_periods`
 ## Cross references
 
 Uses:
-- [EffortClass](EffortClass): `effort_class`
-- [Person](Person): `approval_delegate`, `person`
-- [TimeAllocation](TimeAllocation): `time_allocation`
+- [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass): `effort_class`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `approval_delegate`, `person`
+- [TimeAllocation](https://github.com/fasteiner/xurrent-python/wiki/TimeAllocation): `time_allocation`
 
 Used by:
-- [Person](Person): `get_out_of_office_periods()`
+- [Person](https://github.com/fasteiner/xurrent-python/wiki/Person): `get_out_of_office_periods()`

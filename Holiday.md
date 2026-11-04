@@ -6,7 +6,7 @@
 
 A holiday: a period during which the calendars it is linked to are not active.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -75,12 +75,12 @@ holiday.get_calendars() -> List
 
 Retrieve calendars that contain this holiday.
 
-API: `GET /holidays/{id}/calendars` · Uses: [Calendar](Calendar)
+API: `GET /holidays/{id}/calendars` · Uses: [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar)
 
 ## Cross references
 
 Uses:
-- [Calendar](Calendar): `get_calendars()`
+- [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar): `get_calendars()`
 
 Used by:
-- [Calendar](Calendar): `get_holidays()`
+- [Calendar](https://github.com/fasteiner/xurrent-python/wiki/Calendar): `get_holidays()`

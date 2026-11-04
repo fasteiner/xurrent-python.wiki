@@ -7,7 +7,7 @@
 A product category that groups products and sets their rule set (e.g. physical asset or
 software).
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -22,7 +22,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `reference` | `Optional[str]` | `None` |  |
 | `disabled` | `Optional[bool]` | `None` |  |
 | `picture_uri` | `Optional[str]` | `None` |  |
-| `ui_extension` |  | `None` | [UiExtension](UiExtension) |
+| `ui_extension` |  | `None` | [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension) |
 
 ## Class methods
 
@@ -103,7 +103,7 @@ Used by: `ProductCategory.rule_set`
 ## Cross references
 
 Uses:
-- [UiExtension](UiExtension): `ui_extension`
+- [UiExtension](https://github.com/fasteiner/xurrent-python/wiki/UiExtension): `ui_extension`
 
 Used by:
-- [Product](Product): `category`
+- [Product](https://github.com/fasteiner/xurrent-python/wiki/Product): `category`

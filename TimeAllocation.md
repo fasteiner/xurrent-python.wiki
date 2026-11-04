@@ -7,7 +7,7 @@
 A time allocation: an activity (e.g. a meeting or training) for which people register time
 spent.
 
-[Back to the overview](Home)
+[Back to the overview](https://github.com/fasteiner/xurrent-python/wiki)
 
 ## Fields
 
@@ -22,7 +22,7 @@ The named arguments of the constructor. Every other field of the API response is
 | `customer_category` |  | `None` | [TimeAllocationCustomerCategory](#timeallocationcustomercategory) (unknown values stay text) |
 | `service_category` |  | `None` | [TimeAllocationServiceCategory](#timeallocationservicecategory) (unknown values stay text) |
 | `description_category` |  | `None` | [TimeAllocationDescriptionCategory](#timeallocationdescriptioncategory) (unknown values stay text) |
-| `effort_class` |  | `None` | [EffortClass](EffortClass) |
+| `effort_class` |  | `None` | [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass) |
 
 ## Class methods
 
@@ -129,8 +129,8 @@ Used by: `TimeAllocation.description_category`
 ## Cross references
 
 Uses:
-- [EffortClass](EffortClass): `effort_class`
+- [EffortClass](https://github.com/fasteiner/xurrent-python/wiki/EffortClass): `effort_class`
 
 Used by:
-- [Organization](Organization): `get_time_allocations()`
-- [OutOfOfficePeriod](OutOfOfficePeriod): `time_allocation`
+- [Organization](https://github.com/fasteiner/xurrent-python/wiki/Organization): `get_time_allocations()`
+- [OutOfOfficePeriod](https://github.com/fasteiner/xurrent-python/wiki/OutOfOfficePeriod): `time_allocation`
